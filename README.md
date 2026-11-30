@@ -1,5 +1,5 @@
 # Weather Prediction App 🌦️
-TB3YX3
+
 ## About the Project
 
 The **Weather Prediction App** is a web application that displays current weather conditions, hourly forecasts, and a 7-day weather forecast for a selected location. It uses the Visual Crossing Weather API to fetch weather data and presents it through a simple, user-friendly interface.
